@@ -6,7 +6,7 @@ A browser-based payload transformation toolkit built with React and Vite. It hel
 
 ![License](https://img.shields.io/badge/license-MIT-red)
 ![React](https://img.shields.io/badge/React-18-blue)
-![Vite](https://img.shields.io/badge/Vite-5-purple)
+![Vite](https://img.shields.io/badge/Vite-8-purple)
 
 ### 🔗 [Live Tool → waf-bypass.dev](https://waf-bypass.dev)
 
